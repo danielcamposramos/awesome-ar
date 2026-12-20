@@ -230,6 +230,7 @@ AR has buried more products than it ships, and the dates matter for anyone decid
 - [XR Association](https://xra.org/about/) - The industry association of headset and platform makers, founded by Google, HTC Vive, Microsoft, Meta and Sony Interactive Entertainment.
 - [r/augmentedreality](https://www.reddit.com/r/augmentedreality/) - The main AR discussion subreddit.
 - [VR/AR Association](https://www.thevrara.com/) - A global member network with city chapters, connecting XR businesses, researchers and professionals.
+- [visionOS.fan](https://visionos.fan/) - Weekly newsletter covering Apple Vision Pro and visionOS updates, apps, open-source tools, and community submissions.
 
 ## In fiction
 
